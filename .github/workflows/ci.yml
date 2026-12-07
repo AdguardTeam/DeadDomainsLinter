@@ -18,6 +18,8 @@ jobs:
   test:
     name: Lint, test, build
     uses: AdGuardSoftwareLimited/ext-shared-actions/.github/workflows/test-and-build.yml@master
+    permissions:
+      contents: read
     with:
       package_file: dead-domains-linter.tgz
       team: filters

@@ -29,11 +29,11 @@ guidelines read `AGENTS.md`.
   published package (`"engines": { "node": ">=22.23.5" }` in
   `package.json`). This floor includes the fix for CVE-2026-111497, so do not
   run the tool or the toolchain on an older runtime. CI runs on Node.js 22.23.5
-  (the `adguard/node-ssh:22.23--0` Docker base image).
+  (the `adguard/node-ssh:22.23--1` Docker base image).
 - **pnpm** — a version matching `engines.pnpm` in `package.json`, which is
-  the single source of truth for the supported range (pnpm 10.x). The CI
-  Docker image (`adguard/node-ssh:22.23--0`) bundles a compatible pnpm; if
-  you need to install one locally, use `npm install -g pnpm@10`.
+  `>=12.26.0 <13`. The CI Docker image (`adguard/node-ssh:22.23--1`) bundles
+  a compatible pnpm; if you need to install one locally, use
+  `npm install -g pnpm@12.26.0`.
 - **Git** — to clone the repository and create branches.
 
 ## Getting Started
@@ -187,8 +187,9 @@ update a dependency:
 
 ## Troubleshooting
 
-- **`pnpm` is not installed** — install it with `npm install -g pnpm@10`;
-  the exact supported range is declared in `engines.pnpm` in `package.json`.
+- **`pnpm` is not installed** — install it with `npm install -g pnpm@12.26.0`;
+  the supported range is `>=12.26.0 <13` (declared in `engines.pnpm` in
+  `package.json`).
 
 - **The pre-commit hook does not run** — Husky is installed by the
   `prepare` script during `pnpm install`. If you installed with

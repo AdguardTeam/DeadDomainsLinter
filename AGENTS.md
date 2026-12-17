@@ -74,6 +74,7 @@ full description, usage instructions, and the complete list of flags.
 ├── Dockerfile           # Multi-stage build used by CI (base → deps → source → test / build)
 ├── jest.config.js       # Jest config (node environment, silent)
 ├── package.json         # Manifest, scripts, dependencies
+├── pnpm-workspace.yaml  # pnpm settings: minimumReleaseAge, allowBuilds
 └── README.md            # User-facing usage documentation
 ```
 

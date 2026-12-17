@@ -65,7 +65,7 @@ npm i -g @adguard/dead-domains-linter
 
 > **Note.** npm users are unaffected by the package's `engines.pnpm` field.
 > If you install with pnpm (`pnpm add -g @adguard/dead-domains-linter`), pnpm
-> enforces that range on install, so you need pnpm 10.x (`>=10.33.4 <11`, as
+> enforces that range on install, so you need pnpm 12.x (`>=12.26.0 <13`, as
 > declared in the published `package.json`); other versions fail with
 > `ERR_PNPM_UNSUPPORTED_ENGINE`.
 

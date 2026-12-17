@@ -15,6 +15,8 @@ The format is based on [Keep a Changelog], and this project adheres to [Semantic
 
 - Raised the minimum supported Node.js version to 22.23.5 (CVE-2026-111497),
   a breaking change for installations on older Node.js.
+- Raised the required pnpm version to 12.26.0 (`>=12.26.0 <13`, as declared
+  in `engines.pnpm`) to fix CVE-2026-55698.
 
 ### Deprecated
 

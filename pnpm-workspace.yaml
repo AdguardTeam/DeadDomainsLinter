@@ -3,3 +3,12 @@
 minimumReleaseAge: 10080
 minimumReleaseAgeExclude:
   - '@adguard/*'
+
+# pnpm 12 runs no dependency install scripts unless listed here
+# (strictDepBuilds is true by default). core-js-pure's postinstall only
+# prints a funding notice, so the project does not need it.
+allowBuilds:
+  core-js-pure: false
+  # Optional macOS dependency (via jest-haste-map); its install script runs
+  # node-gyp rebuild, which the project does not need.
+  fsevents: false
